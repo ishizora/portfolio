@@ -1,0 +1,387 @@
+.container{
+	width: 92%;
+	margin: auto;
+	height: 100%;
+	pointer-events: auto;
+	/*border: 2px solid purple;*/
+}
+
+.imageContainer {
+  position: relative;
+  width: 50%;
+  max-width: 400px;	
+  margin-top: 10px;
+}
+
+.imageContainer:hover .overlay{
+	opacity:1;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.overlay {
+  position: absolute; 
+  bottom: 0; 
+  background: rgb(0, 0, 0);
+  background: rgba(0, 0, 0, 0.5);
+  color: #f1f1f1; 
+  width: 90%;
+  transition: .5s ease;
+  opacity:0;
+  color: white;
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+/* HEAD CSS*/
+.top-bar{
+	height: 80px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 20pt;
+	color: #B3B3B3;
+}
+
+/* MAIN CSS*/
+
+.gameCard{
+	margin: auto;
+	margin-top: 5%;
+	margin-bottom: 5%;
+	padding: 15px;
+	border-radius: 15px;
+	border: solid 1px #B3B3B3;
+	
+	width: 75%;
+	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+	background-color: #3a3a3a;
+}
+
+.codeCard{
+	margin: auto;
+	margin-top: 5%;
+	margin-bottom: 5%;
+	padding: 15px;
+	border-radius: 15px;
+	border: solid 1px #B3B3B3;
+	
+	width: 75%;
+	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+	background-color: #3a3a3a;
+}
+
+.formCard{
+	margin: auto;
+	margin-top: 5%;
+	margin-bottom: 5%;
+	padding: 4%;
+	border-radius: 15px;
+	border: solid 1px #B3B3B3;
+	
+	width: 50%;
+	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+	background-color: #3a3a3a;
+}
+
+input[type=text], [type=email],select, textarea {
+	width: 100%; 
+	height: auto;/* Full width */
+	padding: 12px; /* Some padding */ 
+	border: 1px solid #ccc; /* Gray border */
+	border-radius: 4px; /* Rounded borders */
+	box-sizing: border-box; /* Make sure that padding and width stays in place */
+	margin-top: 6px; /* Add a top margin */
+	margin-bottom: 16px; /* Bottom margin */
+	resize: vertical /* Allow the user to vertically resize the textarea (not horizontally) */
+}
+
+.preview{
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	width: 80%;
+	border-radius: 5px;
+	
+	pointer-events: auto;
+	z-index: 1000;
+}
+
+.splide__slide img {
+    width: 100%; /* Oppure una larghezza fissa, es: 500px */
+    height: 100%; /* Imposta un'altezza fissa */
+    object-fit: cover; /*  Mantiene il riempimento senza deformare */
+} 
+
+.button{
+	background-color: #777777;
+	border: none;
+	color: #fff9ef;
+	padding: 10px 27px;
+	text-align: center;
+	display: inline-block;
+	font-size: 16px;
+	margin: 4px 2px;
+	cursor: pointer;
+	-webkit-transition-duration: 0.5s; 
+	transition-duration: 0.5s;
+	border-radius: 4px;
+}
+
+.button:hover{
+	background-color: #d1d1d1;
+}
+
+.about-me{
+	width:100%; 
+	background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* FOOTER CSS */
+
+.social{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 25px;
+	color: #fff9ef;
+}
+
+.socialIcon{
+	display: flex;
+	color: #fff9ef;
+	justify-content: center;
+	align-items: center;
+	text-decoration: none;
+	transition-duration: 0.5s ease-in-out;
+	margin-left: 20px;
+	margin-right: 20px;
+
+}
+.socialIcon:hover{
+	text-decoration: none;
+	color: #fff9ef;
+	cursor: pointer;
+}
+
+
+
+
+h1, h2, p, hr, div{
+	color: #fff9ef;
+	
+}
+
+body { 
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	font-family: "Lato";
+	font-style: light;
+	background-color: #585858;
+}
+
+main{
+	background-image:url("img/bg.png");
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+}
+
+header{
+	background-color:#585858;
+}
+
+footer{
+	background-color:#585858;
+	height:100px;
+	margin-top: 0;
+}
+
+
+.tabs {
+    display: flex;
+	justify-content: center;
+    background-color: #2B2B2B;
+	border-top-right-radius: 15px;
+	border-top-left-radius: 15px;
+}
+
+.tab {
+	padding: 1em;
+	cursor: pointer;
+	color: #fff9ef;
+	transition: 0.3s;
+	margin-left: 2%;
+	border-radius: 13px;
+	margin-top: 7px;
+	margin-bottom: 7px;
+}
+
+.tab:hover{
+	background-color: #585858;
+}
+
+.tab.active {
+    background-color: #585858;
+}
+
+.tab-content{
+	background-color:#585858; 
+	padding:1px;
+	height:auto;
+}
+
+.top-bar-icon{
+	width: 64px;
+	height: 64px;
+}
+
+/*TEST VARI*/
+.about{
+	position: relative;
+	display: flex;
+	gap: 20px;
+}
+
+.about span{
+	position: relative;
+	bottom: 100%;
+	left: 0%;
+	flex-direction: column;
+}
+.about div{
+	flex-direction: column;
+}
+
+.text{
+	font-size: 18pt;
+	text-align: justify;
+	text-justify:auto;
+}
+
+.balloon{
+	padding: 50px;
+	border-radius: 50px;
+	border-top-left-radius: 5px;
+	width: 60%;	
+	align-items: left;
+	align-content: left;
+	background-color: #3a3a3a;
+	margin: 5px;
+
+	border: 1px solid #2b2b2b;
+}
+.balloon2{
+	padding: 50px;
+	border-radius: 50px;
+	border-bottom-left-radius: 5px;
+	width: 60%;
+	align-self: left;
+	background-color: #3a3a3a;
+	margin:5px;
+
+	border: 1px solid #2b2b2b;
+}
+
+.pfp img{
+	width:100px;
+	height:100px;
+	border-radius: 50%;
+	border:2px solid #fff9ef;
+}
+
+.wrap{
+	flex-direction:column ;
+}
+
+
+
+
+
+/* mobile */
+@media only screen and (max-width: 576px){
+	.container{
+		width: 92%;
+		
+	}	
+	
+	main{
+		padding-top: 50vh;
+	}
+
+	.imageContainer{
+		margin: 5px;		
+		display: inline-block;
+		vertical-align: middle;
+	}
+	
+}
+
+/* tablet */
+@media only screen and (max-width: 1199px){
+	.container{
+		width: 92%;
+		
+	}	
+	
+	main{
+		padding-top: 50vh;
+	}
+
+	.imageContainer{
+		margin: 5px;		
+		display: inline-block;
+		vertical-align: middle;
+	}
+
+}
+
+/* desktop */
+@media only screen and (min-width: 1200px){
+	.container{
+		width: 92%;
+		/*padding: 2rem 2rem;*/
+		text-align: center;
+	}	
+	
+	main{
+		padding-top: 50vh;
+	}
+	
+	.gameCard{
+		margin: 1%;
+		padding: 15px;
+		border-radius: 15px;
+		
+		width: 40%;
+		display: inline-block;
+		vertical-align: middle;
+	}
+
+	.codeCard{
+		margin: 1%;
+		padding: 15px;
+		border-radius: 15px;
+
+		width: 10%;
+		display: inline-block;
+		vertical-align: middle;
+	}
+
+	.imageContainer{
+		margin: 5px;		
+		display: inline-block;
+		vertical-align: middle;
+	}
+}
+

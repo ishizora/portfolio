@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="it">
+	<head>
+		<title>Ishizora's Portfolio</title>
+		
+		<meta charset="UTF-8">
+		<link rel="stylesheet" href="style.css"> 
+		<link rel="icon" type="image/x-icon" href="img/Marchio.png">
+		<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">		
+		<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+		<link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css" integrity="sha512-YWzhKL2whUzgiheMoBFwW8CKV4qpHQAEuvilg9FAn5VJUDwKZZxkJNuGM4XkWuk94WCrrwslk8yWNGmY1EduTA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	</head>
+	
+	<body>
+	
+		<header>
+			<div class="container">
+				<section class="top-bar">
+					<h1>Ishizora</h1>
+				</section>
+			</div>
+		</header>
+		
+		<main>
+			<section class="about-me">
+				<div class="container" style="margin-bottom: 25vh; margin-top: -25vh; padding: 25px;">
+					<div>
+						Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+						<br> Sed ipsa, in voluptas minus dolor odio enim expedita voluptatum libero iste, reiciendis laboriosam cum modi debitis quis ipsum, rerum recusandae? 
+						<br> Sed, ipsa? Corrupti esse inventore ab repudiandae maiores eligendi aperiam! 
+						<br> Est vero ea iure aperiam quidem a ullam fuga, reprehenderit modi.
+					</div>
+				</div>
+			</section>
+
+			<div id="app">
+				<!-- Sezione per la barra di navigazione -->
+				<div class="tabs">
+					<div 
+						class="tab" 
+						:class="{ active: currentTab === 'overview' }" 
+						@click="currentTab = 'overview'"
+					>
+						<img class="top-bar-icon" src="img/icons/research.png" alt="Overview">
+					</div>
+
+					<div 
+						class="tab" 
+						:class="{ active: currentTab === 'game' }" 
+						@click="currentTab = 'game'"
+					>
+						<img class="top-bar-icon" src="img/icons/unity.png" alt="Game Development">
+					</div>
+					<div 
+						class="tab" 
+						:class="{ active: currentTab === 'art' }" 
+						@click="currentTab = 'art'"
+					>
+					 	<img class="top-bar-icon" src="img/icons/painting.png" alt="Art Portfolio">
+					</div>
+
+					<div 
+						class="tab" 
+						:class="{ active: currentTab === 'coding' }"
+						@click="currentTab = 'coding' "
+					>
+						<img class="top-bar-icon" src="img/icons/web-development.png" alt="Coding Skills">
+					</div>
+
+					<div 
+						class="tab" 
+						:class="{ active: currentTab === 'contact' }"
+						@click="currentTab = 'contact' "
+					>
+						<img class="top-bar-icon" src="img/icons/contact-us.png" alt="Contact">
+					</div>
+					
+				</div>
+
+
+				<div class="tab-content">
+				<!-- TAB relativa all'Overview -->		
+					<div v-show="currentTab === 'overview'">
+						<div class="container">
+							<h1>Hi I'm Matteo Marucci.</h1>
+							<br>
+							<div class="about">
+								<span class="pfp">
+									<img src="img/tmpPfp.jpg" alt="Profile picture">
+								</span>
+
+								<div class="balloon">
+									<div class="text">
+										I'm a 20 years old game programmer and web Developer from Italy 🇮🇹<br><br>
+										I describe myself as a problem solver that seeks opportunities to learn new things, 
+										at the same time, constantly improving my skills. I enjoy creating games that feel great to play,
+										with clean code that is easy to read. I thrive on difficult challenges, maybe a little too much 
+										sometimes as I have a hard time letting go if I can not come up with a solution during a coding session.
+									</div>	
+								</div>
+							</div>
+						<!-- Parte relativa ai progetti "pinnati"-->
+							<section>
+								<span>
+									<h1>📌Pinned Projects📌</h1>
+										<div class="text">
+											These are some of my favorite projects that I loved to work on.
+										</div>
+										
+										<div class="gameCard">
+											<h2>Racing Car Game</h2>
+											<img class="preview" src="img/games/RacingCarGame/image0.png" alt="">
+											<p>Completa due giti nel minor tempo possibile!</p>
+										</div>
+
+										<div class="gameCard">
+											<h2>Block Puzzle</h2>
+											<img class="preview" src="img/games/BlockPuzzle/image0.png" alt="">
+											<p>Distruggi più blocchi che puoi!</p>
+										</div>
+
+										<div class="gameCard">
+											<h2>Project:TAE</h2>
+											<img class="preview" src="img/WorkInProgress.png" alt="">
+											<p>???</p>
+										</div>
+								</span>
+								
+
+								<span class="about">
+									<span class="pfp">
+										<img src="img/tmpPfp.jpg" alt="Profile picture">
+									</span>
+
+									<div class="wrap">
+										<div class="balloon2">
+											<div class="text">
+												These are some project that I made on my own on Unity3d.
+											</div>
+										</div>
+
+										<div class="balloon">
+											<div class="text">
+												These are some project that I made on my own on Unity3d.
+											</div>
+										</div>
+									</div>
+
+								</span>	
+							</section>
+						</div>
+					</div>
+
+				<!-- TAB relativa allo showcase dei giochi -->
+					<div v-show="currentTab === 'game'">
+						<div class="container">
+							<h1>Games</h1>
+							<div class="gameCard" v-for="game in games" :key="game.id">
+								<h2>{{ game.title }}</h2>	
+								<div class="preview">						
+									<slider :chiave="game.id" :foto1="game.foto1" :foto2="game.foto2" :foto3="game.foto3"></slider>							
+								</div>	
+								<p>{{ game.description }}</p>
+								<button v-on:click="scarica(game)" class="button">Download</button>
+							</div>
+						</div>
+
+						<!-- 
+						 implementare finestra pop-up al posto delle gameCard 
+						 per quanto riguada la sezione relativa al Game dev.
+						-->
+					</div>
+
+				<!-- TAB relativa allo showcase dei disegni -->		
+					<div v-show="currentTab === 'art'">
+						<div class="container">
+							<h1>Art</h1>
+							<div class="imageContainer" v-for="img in Image" :key="Image.id">
+								<div class="image">
+									<img :src="img.foto" class="image">
+									<div class="overlay"> <p>{{ img.title }}</p></div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				<!-- TAB relativa ai linguaggi di programmazione -->		
+					<div v-show="currentTab === 'coding'">
+						<div class="container">
+							<h1>Coding</h1>
+								<div class="text">
+									<br>
+										I describe myself as a problem solver that seeks opportunities to learn new things, 
+										at the same time, constantly improving my skills. I enjoy creating games that feel great to play,
+										with clean code that is easy to read. I thrive on difficult challenges, maybe a little too much 
+										sometimes as I have a hard time letting go if I can not come up with a solution during a coding session.
+									<br><br><br>
+								</div>
+							<div class="codeCard" v-for="code in Coding" :key="code.id">
+								<h2>{{ code.language }}</h2>
+								<img :src="code.icon" style="width: 128px;">
+								<p>{{ code.skillLevel }}</p>
+							</div>
+						</div>
+					</div>
+
+				<!-- TAB relativa al form di contatto -->		
+					<div v-show="currentTab === 'contact'">
+						<div class="container">
+							<h1>Contact</h1>
+								<div class="text">
+									<br>
+										I describe myself as a problem solver that seeks opportunities to learn new things, 
+										at the same time, constantly improving my skills. I enjoy creating games that feel great to play,
+										with clean code that is easy to read. I thrive on difficult challenges, maybe a little too much 
+										sometimes as I have a hard time letting go if I can not come up with a solution during a coding session.
+									<br><br><br>
+								</div>
+
+							<div class="formCard">
+								<form action="action_page.php" class= "contactCard">
+
+									<label for="name">NAME</label>
+									<input type="text" id="name" name="Name" placeholder="Your name...">
+
+									<label for="email">EMAIL</label>
+									<input type="email" id="email" name="email" placeholder="Your email address...">
+
+									<label for="message">MESSAGE</label>
+									<textarea id="message" name="message" placeholder="Write your message here..." style="height:200px"></textarea>
+
+									<input type="submit" value="Send" class="button">
+								</form>
+							</div>
+						</div>
+					</div>
+					
+				</div>
+			</div>
+		</main>
+
+		
+		<footer>
+			<div class="container">
+				<hr style="margin: 0px;"> 
+				
+				<div class="social">
+					<a href="https://www.instagram.com/_mettium_/" target="_blank" rel="no-referrer" class="socialIcon"><i class="fa-brands fa-instagram fa-xl"></i> <p> Instagram</p> </a>
+					<a href="https://it.pinterest.com/marucci0718/_pins/" target="_blank" rel="no-referrer" class="socialIcon"><i class="fa-brands fa-pinterest fa-xl"></i> Pinterest</a>
+				</div> 
+				
+			</div>
+		</footer>
+		
+		
+		<script src="js/app.js"></script>
+	</body>
+
+</html>
